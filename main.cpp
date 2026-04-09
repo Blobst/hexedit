@@ -1,5 +1,6 @@
 
 #include <cctype>
+#include <cstdio>
 #include <cstdlib>
 #include <fstream>
 #include <iomanip>
@@ -156,6 +157,7 @@ int main() {
 
 		if (key == 'q') {
 			if (modified) {
+				printw("Bye gng ;)");
 				printw("Warning: unsaved changes!\n");
 				refresh();
 				getch();
